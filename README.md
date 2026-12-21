@@ -1,10 +1,11 @@
-﻿# Emote Resizer
+# Emote Resizer
 
-Aplikasi Windows untuk mengubah ukuran gambar menjadi emote dan badge (Twitch, YouTube, Discord, Kick, 7TV/BTTV/FFZ, Telegram).
+Emote Resizer for Windows by Pineapple Household Ltd. Turn one image or animated GIF into ready-to-upload emotes for Twitch, YouTube, Discord, Kick, Telegram, 7TV, BTTV and FFZ.
 
-## Cara pasang
+## Install
 
-1. Download installer terbaru di halaman Releases: https://github.com/arkb-blip/emote-resizer/releases/latest
-2. Jalankan `EmoteResizer-Setup.exe`.
+1. Download the latest `EmoteResizer-Setup.exe` from [Releases](https://github.com/arkb-blip/emote-resizer/releases/latest).
+2. Run `EmoteResizer-Setup.exe`.
+3. If Windows SmartScreen says "Unknown publisher", click **More info** > **Run anyway**.
 
-Aplikasi akan memberi tahu otomatis kalau ada versi baru.
+The app tells you when a new version is available.
